@@ -13,7 +13,7 @@
 
 Explore the model outputs directly in your browser—no cloning, installation, or dataset downloads needed:
 
-👉 **[Launch MedVision-LLM Live Showcase](https://subashis-dev.github.io/medvision-llm/)**
+👉 **[Launch MedVision-LLM Live Showcase](https://subashis-roy.github.io/medvision-llm/)**
 
 * 🔴 **Glioma Tumour** — intra-axial brain parenchymal lesion
 * 🟠 **Meningioma** — extra-axial dural-based lesion
